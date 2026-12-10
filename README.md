@@ -23,3 +23,6 @@ Sentinel-2 Level-2A
 CHIRPS
 ERA5-Land
 
+DESCRIPTION ABOUT THE FOLDER AND FILES:
+Folder-technical report
+Files-contain codes from 1.1 to 1.7
